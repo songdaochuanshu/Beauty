@@ -22,6 +22,7 @@ interface ILoliconImage {
   urls: {
     original: string;
     regular?: string;
+    small?: string;
     thumb?: string;
   };
 }
@@ -48,7 +49,10 @@ const CATEGORIES = [
 
 // 经 Vercel Function 转发（api/images.js）：Lolicon API 拒绝带 Origin/Referer 的
 // 浏览器直连、也拒绝 Cloudflare 出口，Vercel 出口可正常访问
-const LOLICON_API = 'https://beauty-api-proxy-songdaochuanshus-projects.vercel.app/api/images';
+const LOLICON_API = 'https://beauty-api.openserve.cloud/api/images';
+// 图片也经同一转发域名走：i.pixiv.re 直连国内太慢
+const proxyImg = (u?: string) =>
+  u ? `https://beauty-api.openserve.cloud/api/img?u=${encodeURIComponent(u)}` : '';
 
 const App: React.FC = () => {
   const [images, setImages] = useState<IImage[]>([]);
@@ -64,8 +68,9 @@ const App: React.FC = () => {
       const params = new URLSearchParams({
         r18: '0',
         num: '20',
-        size: 'regular',
+        size: 'small',
       });
+      params.append('size', 'regular');
       params.append('size', 'original');
       
       if (currentCategory.tag) {
@@ -109,8 +114,8 @@ const App: React.FC = () => {
         height: img.height,
         title: img.title,
         tags: img.tags,
-        url: img.urls.regular || img.urls.original,
-        download_url: img.urls.original,
+        url: proxyImg(img.urls.small || img.urls.regular || img.urls.original),
+        download_url: proxyImg(img.urls.regular || img.urls.original),
       }));
 
       // 更新分页游标

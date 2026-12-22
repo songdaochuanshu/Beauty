@@ -4,7 +4,7 @@
 
 ### 项目概述
 
-Beauty 是一个基于现代 Web 技术栈构建的艺术感瀑布流图片展示应用。它旨在提供一个流畅、美观且响应式的图片浏览体验，通过无限滚动加载来自 [Picsum Photos](https://picsum.photos/) 的高质量图片。项目采用了最新的 React 18、TypeScript、Vite 5 和 Tailwind CSS，并结合 Framer Motion 实现了优雅的动画效果，为用户带来沉浸式的视觉享受。
+Beauty 是一个基于现代 Web 技术栈构建的艺术感瀑布流图片展示应用。它旨在提供一个流畅、美观且响应式的图片浏览体验，通过无限滚动加载来自 [Lolicon API](https://api.lolicon.app/) 的高质量图片。项目采用了最新的 React 18、TypeScript、Vite 5 和 Tailwind CSS，并结合 Framer Motion 实现了优雅的动画效果，为用户带来沉浸式的视觉享受。
 
 ### 主要特性
 
@@ -64,7 +64,7 @@ yarn build
 
 ### Project Overview
 
-Beauty is an aesthetically pleasing waterfall layout image display application built with a modern web technology stack. It aims to provide a smooth, beautiful, and responsive image browsing experience by infinitely loading high-quality images from [Picsum Photos](https://picsum.photos/). The project leverages the latest React 18, TypeScript, Vite 5, and Tailwind CSS, combined with Framer Motion for elegant animations, offering users an immersive visual feast.
+Beauty is an aesthetically pleasing waterfall layout image display application built with a modern web technology stack. It aims to provide a smooth, beautiful, and responsive image browsing experience by infinitely loading high-quality images from [Lolicon API](https://api.lolicon.app/). The project leverages the latest React 18, TypeScript, Vite 5, and Tailwind CSS, combined with Framer Motion for elegant animations, offering users an immersive visual feast.
 
 ### Key Features
 

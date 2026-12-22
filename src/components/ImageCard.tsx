@@ -38,7 +38,7 @@ const ImageCard: React.FC<ImageCardProps> = ({ image, index, onSelect }) => {
         className="relative w-full bg-neutral-200 overflow-hidden"
       >
         <img
-          src={image.download_url}
+          src={image.url}
           alt="Beauty Image"
           className={`absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-105 ${
             isLoaded ? 'opacity-100' : 'opacity-0'

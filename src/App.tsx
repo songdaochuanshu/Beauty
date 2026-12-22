@@ -46,8 +46,9 @@ const CATEGORIES = [
   { id: 'fgo', name: 'FGO', tag: 'Fate/GrandOrder' },
 ];
 
-// 经同源 Pages Function 转发：Lolicon API 拒绝带 Origin/Referer 的浏览器直连（403）
-const LOLICON_API = '/api/images';
+// 经 Vercel Function 转发（api/images.js）：Lolicon API 拒绝带 Origin/Referer 的
+// 浏览器直连、也拒绝 Cloudflare 出口，Vercel 出口可正常访问
+const LOLICON_API = 'https://beauty-api-proxy-songdaochuanshus-projects.vercel.app/api/images';
 
 const App: React.FC = () => {
   const [images, setImages] = useState<IImage[]>([]);
